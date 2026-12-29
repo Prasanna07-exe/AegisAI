@@ -1,0 +1,33 @@
+{
+    "dataset": "data/interim/sample_test.csv",
+    "validation": {
+        "total_rows": 5,
+        "total_columns": 5,
+        "duplicate_rows": 1,
+        "missing_values": {},
+        "infinite_values": {},
+        "column_types": {
+            "Flow Duration": "int64",
+            "Total Fwd Packets": "int64",
+            "Total Backward Packets": "int64",
+            "Protocol": "int64",
+            "Label": "str"
+        }
+    },
+    "features": {
+        "numeric_features": [
+            "Flow Duration",
+            "Total Fwd Packets",
+            "Total Backward Packets",
+            "Protocol"
+        ],
+        "categorical_features": [],
+        "constant_features": [],
+        "high_cardinality_features": [],
+        "label_column": "Label",
+        "class_distribution": {
+            "BENIGN": 3,
+            "DDoS": 2
+        }
+    }
+}
