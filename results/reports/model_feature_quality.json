@@ -1,0 +1,691 @@
+{
+  "total_rows": 2099976,
+  "daily_rows": {
+    "friday": 547557,
+    "monday": 371624,
+    "thursday": 362076,
+    "tuesday": 322078,
+    "wednesday": 496641
+  },
+  "feature_count": 84,
+  "protocol_values": [
+    "0",
+    "1",
+    "17",
+    "6"
+  ],
+  "features": {
+    "Src Port": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 65535.0,
+      "nonzero": 2097863,
+      "rows": 2099976
+    },
+    "Dst Port": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 65529.0,
+      "nonzero": 2097863,
+      "rows": 2099976
+    },
+    "Protocol": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 17.0,
+      "nonzero": 2098466,
+      "rows": 2099976
+    },
+    "Flow Duration": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 119999998.0,
+      "nonzero": 2099971,
+      "rows": 2099976
+    },
+    "Total Fwd Packet": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 219759.0,
+      "nonzero": 2099943,
+      "rows": 2099976
+    },
+    "Total Bwd packets": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 291922.0,
+      "nonzero": 2044907,
+      "rows": 2099976
+    },
+    "Total Length of Fwd Packet": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 12870252.0,
+      "nonzero": 1793585,
+      "rows": 2099976
+    },
+    "Total Length of Bwd Packet": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 655452323.0,
+      "nonzero": 1768062,
+      "rows": 2099976
+    },
+    "Fwd Packet Length Max": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 24820.0,
+      "nonzero": 1793585,
+      "rows": 2099976
+    },
+    "Fwd Packet Length Min": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 1472.0,
+      "nonzero": 1004178,
+      "rows": 2099976
+    },
+    "Fwd Packet Length Mean": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 5775.5,
+      "nonzero": 1793585,
+      "rows": 2099976
+    },
+    "Fwd Packet Length Std": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 7116.541297564128,
+      "nonzero": 832763,
+      "rows": 2099976
+    },
+    "Bwd Packet Length Max": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 19530.0,
+      "nonzero": 1768062,
+      "rows": 2099976
+    },
+    "Bwd Packet Length Min": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 1983.0,
+      "nonzero": 991820,
+      "rows": 2099976
+    },
+    "Bwd Packet Length Mean": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 4370.686524002315,
+      "nonzero": 1768062,
+      "rows": 2099976
+    },
+    "Bwd Packet Length Std": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 6715.738331213727,
+      "nonzero": 821835,
+      "rows": 2099976
+    },
+    "Flow Bytes/s": {
+      "missing": 5,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 253000000.0,
+      "nonzero": 1797723,
+      "rows": 2099976
+    },
+    "Flow Packets/s": {
+      "missing": 5,
+      "non_numeric": 0,
+      "min": 0.0250000895836543,
+      "max": 3000000.0,
+      "nonzero": 2099971,
+      "rows": 2099976
+    },
+    "Flow IAT Mean": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 69000029.0,
+      "nonzero": 2099971,
+      "rows": 2099976
+    },
+    "Flow IAT Std": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 84819214.85657084,
+      "nonzero": 1607265,
+      "rows": 2099976
+    },
+    "Flow IAT Max": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 119999735.0,
+      "nonzero": 2099971,
+      "rows": 2099976
+    },
+    "Flow IAT Min": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 69000029.0,
+      "nonzero": 2018733,
+      "rows": 2099976
+    },
+    "Fwd IAT Total": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 119999998.0,
+      "nonzero": 1634228,
+      "rows": 2099976
+    },
+    "Fwd IAT Mean": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 119999570.0,
+      "nonzero": 1634228,
+      "rows": 2099976
+    },
+    "Fwd IAT Std": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 83228041.45824479,
+      "nonzero": 931655,
+      "rows": 2099976
+    },
+    "Fwd IAT Max": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 119999869.0,
+      "nonzero": 1634228,
+      "rows": 2099976
+    },
+    "Fwd IAT Min": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 119999570.0,
+      "nonzero": 1595311,
+      "rows": 2099976
+    },
+    "Bwd IAT Total": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 119999992.0,
+      "nonzero": 1582781,
+      "rows": 2099976
+    },
+    "Bwd IAT Mean": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 119976977.0,
+      "nonzero": 1582781,
+      "rows": 2099976
+    },
+    "Bwd IAT Std": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 84620454.91855389,
+      "nonzero": 829222,
+      "rows": 2099976
+    },
+    "Bwd IAT Max": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 119991381.0,
+      "nonzero": 1582781,
+      "rows": 2099976
+    },
+    "Bwd IAT Min": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 119976977.0,
+      "nonzero": 1571419,
+      "rows": 2099976
+    },
+    "Fwd PSH Flags": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 5520.0,
+      "nonzero": 789847,
+      "rows": 2099976
+    },
+    "Bwd PSH Flags": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 9761.0,
+      "nonzero": 778367,
+      "rows": 2099976
+    },
+    "Fwd URG Flags": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 16.0,
+      "nonzero": 93,
+      "rows": 2099976
+    },
+    "Bwd URG Flags": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 2.0,
+      "nonzero": 1,
+      "rows": 2099976
+    },
+    "Fwd RST Flags": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 190.0,
+      "nonzero": 370192,
+      "rows": 2099976
+    },
+    "Bwd RST Flags": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 12.0,
+      "nonzero": 257935,
+      "rows": 2099976
+    },
+    "Fwd Header Length": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": -32708.0,
+      "max": 32748.0,
+      "nonzero": 2097830,
+      "rows": 2099976
+    },
+    "Bwd Header Length": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": -32764.0,
+      "max": 32680.0,
+      "nonzero": 2044802,
+      "rows": 2099976
+    },
+    "Fwd Packets/s": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 2000000.0,
+      "nonzero": 2099938,
+      "rows": 2099976
+    },
+    "Bwd Packets/s": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 2000000.0,
+      "nonzero": 2044907,
+      "rows": 2099976
+    },
+    "Packet Length Min": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 1408.0,
+      "nonzero": 1001187,
+      "rows": 2099976
+    },
+    "Packet Length Max": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 24820.0,
+      "nonzero": 1797728,
+      "rows": 2099976
+    },
+    "Packet Length Mean": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 2125.666666666667,
+      "nonzero": 1797728,
+      "rows": 2099976
+    },
+    "Packet Length Std": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 4693.160684645995,
+      "nonzero": 1744355,
+      "rows": 2099976
+    },
+    "Packet Length Variance": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 22025757.211906865,
+      "nonzero": 1744355,
+      "rows": 2099976
+    },
+    "FIN Flag Count": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 60.0,
+      "nonzero": 769843,
+      "rows": 2099976
+    },
+    "SYN Flag Count": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 52.0,
+      "nonzero": 1034288,
+      "rows": 2099976
+    },
+    "RST Flag Count": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 190.0,
+      "nonzero": 610656,
+      "rows": 2099976
+    },
+    "PSH Flag Count": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 9861.0,
+      "nonzero": 793947,
+      "rows": 2099976
+    },
+    "ACK Flag Count": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 511681.0,
+      "nonzero": 1061320,
+      "rows": 2099976
+    },
+    "URG Flag Count": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 16.0,
+      "nonzero": 94,
+      "rows": 2099976
+    },
+    "CWR Flag Count": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 23.0,
+      "nonzero": 764,
+      "rows": 2099976
+    },
+    "ECE Flag Count": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 14.0,
+      "nonzero": 686,
+      "rows": 2099976
+    },
+    "Down/Up Ratio": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 16.928571428571427,
+      "nonzero": 2044874,
+      "rows": 2099976
+    },
+    "Average Packet Size": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 2125.6666666666665,
+      "nonzero": 1797728,
+      "rows": 2099976
+    },
+    "Fwd Segment Size Avg": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 5775.5,
+      "nonzero": 1793585,
+      "rows": 2099976
+    },
+    "Bwd Segment Size Avg": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 4370.6865240023135,
+      "nonzero": 1768062,
+      "rows": 2099976
+    },
+    "Fwd Bytes/Bulk Avg": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 1827185.0,
+      "nonzero": 86979,
+      "rows": 2099976
+    },
+    "Fwd Packet/Bulk Avg": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 3812.0,
+      "nonzero": 86979,
+      "rows": 2099976
+    },
+    "Fwd Bulk Rate Avg": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 974000000.0,
+      "nonzero": 86979,
+      "rows": 2099976
+    },
+    "Bwd Bytes/Bulk Avg": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 156761876.0,
+      "nonzero": 291647,
+      "rows": 2099976
+    },
+    "Bwd Packet/Bulk Avg": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 58270.0,
+      "nonzero": 291647,
+      "rows": 2099976
+    },
+    "Bwd Bulk Rate Avg": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 1369000000.0,
+      "nonzero": 291647,
+      "rows": 2099976
+    },
+    "Subflow Fwd Packets": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 1.0,
+      "nonzero": 55069,
+      "rows": 2099976
+    },
+    "Subflow Fwd Bytes": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 1777.0,
+      "nonzero": 1788108,
+      "rows": 2099976
+    },
+    "Subflow Bwd Packets": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 1.0,
+      "nonzero": 33,
+      "rows": 2099976
+    },
+    "Subflow Bwd Bytes": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 2090.0,
+      "nonzero": 1766598,
+      "rows": 2099976
+    },
+    "FWD Init Win Bytes": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 65535.0,
+      "nonzero": 1089137,
+      "rows": 2099976
+    },
+    "Bwd Init Win Bytes": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 65535.0,
+      "nonzero": 818846,
+      "rows": 2099976
+    },
+    "Fwd Act Data Pkts": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 9130.0,
+      "nonzero": 1517149,
+      "rows": 2099976
+    },
+    "Fwd Seg Size Min": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 44.0,
+      "nonzero": 2090608,
+      "rows": 2099976
+    },
+    "Active Mean": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 110097488.0,
+      "nonzero": 460222,
+      "rows": 2099976
+    },
+    "Active Std": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 74154397.74458432,
+      "nonzero": 215171,
+      "rows": 2099976
+    },
+    "Active Max": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 110097488.0,
+      "nonzero": 460222,
+      "rows": 2099976
+    },
+    "Active Min": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 110097488.0,
+      "nonzero": 460222,
+      "rows": 2099976
+    },
+    "Idle Mean": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 119999735.0,
+      "nonzero": 467082,
+      "rows": 2099976
+    },
+    "Idle Std": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 76914831.60257196,
+      "nonzero": 220390,
+      "rows": 2099976
+    },
+    "Idle Max": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 119999735.0,
+      "nonzero": 467082,
+      "rows": 2099976
+    },
+    "Idle Min": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 119999735.0,
+      "nonzero": 467082,
+      "rows": 2099976
+    },
+    "ICMP Code": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": -1.0,
+      "max": 10.0,
+      "nonzero": 2099859,
+      "rows": 2099976
+    },
+    "ICMP Type": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": -1.0,
+      "max": 11.0,
+      "nonzero": 2099935,
+      "rows": 2099976
+    },
+    "Total TCP Flow Time": {
+      "missing": 0,
+      "non_numeric": 0,
+      "min": 0.0,
+      "max": 30290439669.0,
+      "nonzero": 1098771,
+      "rows": 2099976
+    }
+  }
+}

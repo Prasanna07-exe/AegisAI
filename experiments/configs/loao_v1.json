@@ -1,0 +1,31 @@
+
+{
+  "experiment_name": "AegisAI_LOAO_v1",
+  "dataset": "CIC-IDS2017 Improved",
+  "random_seed": 42,
+  "split_unit": "individual_flow",
+  "primary_attack_families": [
+    "DDoS",
+    "DoS",
+    "Port Scan",
+    "Brute Force"
+  ],
+  "benign_split": {
+    "train": 0.70,
+    "validation": 0.15,
+    "test": 0.15,
+    "stratification": "capture_day"
+  },
+  "known_attack_assignment": "train",
+  "heldout_attack_assignment": "test",
+  "validation_attack_samples": false,
+  "excluded_statuses": [
+    "EXCLUDE_PRIMARY",
+    "SENSITIVITY_ONLY",
+    "REVIEW_REQUIRED"
+  ],
+  "threshold_calibration": {
+    "target_false_positive_rate": 0.01,
+    "calibration_data": "validation_benign_only"
+  }
+}
