@@ -1,0 +1,233 @@
+{
+    "dataset": "CIC-IDS2017 Improved",
+    "total_rows": 2099976,
+    "original_label_counts": {
+        "BENIGN": 1582566,
+        "DDoS": 95144,
+        "Botnet - Attempted": 4067,
+        "Portscan": 159066,
+        "Botnet": 736,
+        "Infiltration - Portscan": 71767,
+        "Web Attack - Brute Force - Attempted": 1292,
+        "Infiltration": 36,
+        "Infiltration - Attempted": 45,
+        "Web Attack - Brute Force": 73,
+        "Web Attack - XSS - Attempted": 655,
+        "Web Attack - XSS": 18,
+        "Web Attack - SQL Injection": 13,
+        "Web Attack - SQL Injection - Attempted": 5,
+        "FTP-Patator": 3972,
+        "SSH-Patator": 2961,
+        "FTP-Patator - Attempted": 12,
+        "SSH-Patator - Attempted": 27,
+        "DoS Hulk": 158468,
+        "DoS Slowloris": 3859,
+        "DoS Slowhttptest - Attempted": 3368,
+        "DoS Slowloris - Attempted": 1847,
+        "DoS Slowhttptest": 1740,
+        "DoS Hulk - Attempted": 581,
+        "DoS GoldenEye": 7567,
+        "DoS GoldenEye - Attempted": 80,
+        "Heartbleed": 11
+    },
+    "attack_family_counts_including_attempted": {
+        "BENIGN": 1582566,
+        "DDoS": 95144,
+        "Botnet": 4803,
+        "Port Scan": 159066,
+        "Infiltration-Portscan": 71767,
+        "Web Attack": 2056,
+        "Infiltration": 81,
+        "Brute Force": 6972,
+        "DoS": 177510,
+        "Heartbleed": 11
+    },
+    "primary_eligible_family_counts": {
+        "BENIGN": 1582566,
+        "DDoS": 95144,
+        "Port Scan": 159066,
+        "Botnet": 736,
+        "Infiltration": 36,
+        "Web Attack": 104,
+        "Brute Force": 6933,
+        "DoS": 171634,
+        "Heartbleed": 11
+    },
+    "evaluation_status_counts": {
+        "INCLUDE_PRIMARY": 2016230,
+        "EXCLUDE_PRIMARY": 11979,
+        "SENSITIVITY_ONLY": 71767
+    },
+    "attempted_counts": {
+        "False": 2087997,
+        "True": 11979
+    },
+    "unresolved_labels": {},
+    "mapping_definitions": {
+        "BENIGN": {
+            "original_label": "BENIGN",
+            "attack_family": "BENIGN",
+            "attempted": false,
+            "evaluation_status": "INCLUDE_PRIMARY"
+        },
+        "DDoS": {
+            "original_label": "DDoS",
+            "attack_family": "DDoS",
+            "attempted": false,
+            "evaluation_status": "INCLUDE_PRIMARY"
+        },
+        "Botnet - Attempted": {
+            "original_label": "Botnet - Attempted",
+            "attack_family": "Botnet",
+            "attempted": true,
+            "evaluation_status": "EXCLUDE_PRIMARY"
+        },
+        "Portscan": {
+            "original_label": "Portscan",
+            "attack_family": "Port Scan",
+            "attempted": false,
+            "evaluation_status": "INCLUDE_PRIMARY"
+        },
+        "Botnet": {
+            "original_label": "Botnet",
+            "attack_family": "Botnet",
+            "attempted": false,
+            "evaluation_status": "INCLUDE_PRIMARY"
+        },
+        "Infiltration - Portscan": {
+            "original_label": "Infiltration - Portscan",
+            "attack_family": "Infiltration-Portscan",
+            "attempted": false,
+            "evaluation_status": "SENSITIVITY_ONLY"
+        },
+        "Web Attack - Brute Force - Attempted": {
+            "original_label": "Web Attack - Brute Force - Attempted",
+            "attack_family": "Web Attack",
+            "attempted": true,
+            "evaluation_status": "EXCLUDE_PRIMARY"
+        },
+        "Infiltration": {
+            "original_label": "Infiltration",
+            "attack_family": "Infiltration",
+            "attempted": false,
+            "evaluation_status": "INCLUDE_PRIMARY"
+        },
+        "Infiltration - Attempted": {
+            "original_label": "Infiltration - Attempted",
+            "attack_family": "Infiltration",
+            "attempted": true,
+            "evaluation_status": "EXCLUDE_PRIMARY"
+        },
+        "Web Attack - Brute Force": {
+            "original_label": "Web Attack - Brute Force",
+            "attack_family": "Web Attack",
+            "attempted": false,
+            "evaluation_status": "INCLUDE_PRIMARY"
+        },
+        "Web Attack - XSS - Attempted": {
+            "original_label": "Web Attack - XSS - Attempted",
+            "attack_family": "Web Attack",
+            "attempted": true,
+            "evaluation_status": "EXCLUDE_PRIMARY"
+        },
+        "Web Attack - XSS": {
+            "original_label": "Web Attack - XSS",
+            "attack_family": "Web Attack",
+            "attempted": false,
+            "evaluation_status": "INCLUDE_PRIMARY"
+        },
+        "Web Attack - SQL Injection": {
+            "original_label": "Web Attack - SQL Injection",
+            "attack_family": "Web Attack",
+            "attempted": false,
+            "evaluation_status": "INCLUDE_PRIMARY"
+        },
+        "Web Attack - SQL Injection - Attempted": {
+            "original_label": "Web Attack - SQL Injection - Attempted",
+            "attack_family": "Web Attack",
+            "attempted": true,
+            "evaluation_status": "EXCLUDE_PRIMARY"
+        },
+        "FTP-Patator": {
+            "original_label": "FTP-Patator",
+            "attack_family": "Brute Force",
+            "attempted": false,
+            "evaluation_status": "INCLUDE_PRIMARY"
+        },
+        "SSH-Patator": {
+            "original_label": "SSH-Patator",
+            "attack_family": "Brute Force",
+            "attempted": false,
+            "evaluation_status": "INCLUDE_PRIMARY"
+        },
+        "FTP-Patator - Attempted": {
+            "original_label": "FTP-Patator - Attempted",
+            "attack_family": "Brute Force",
+            "attempted": true,
+            "evaluation_status": "EXCLUDE_PRIMARY"
+        },
+        "SSH-Patator - Attempted": {
+            "original_label": "SSH-Patator - Attempted",
+            "attack_family": "Brute Force",
+            "attempted": true,
+            "evaluation_status": "EXCLUDE_PRIMARY"
+        },
+        "DoS Hulk": {
+            "original_label": "DoS Hulk",
+            "attack_family": "DoS",
+            "attempted": false,
+            "evaluation_status": "INCLUDE_PRIMARY"
+        },
+        "DoS Slowloris": {
+            "original_label": "DoS Slowloris",
+            "attack_family": "DoS",
+            "attempted": false,
+            "evaluation_status": "INCLUDE_PRIMARY"
+        },
+        "DoS Slowhttptest - Attempted": {
+            "original_label": "DoS Slowhttptest - Attempted",
+            "attack_family": "DoS",
+            "attempted": true,
+            "evaluation_status": "EXCLUDE_PRIMARY"
+        },
+        "DoS Slowloris - Attempted": {
+            "original_label": "DoS Slowloris - Attempted",
+            "attack_family": "DoS",
+            "attempted": true,
+            "evaluation_status": "EXCLUDE_PRIMARY"
+        },
+        "DoS Slowhttptest": {
+            "original_label": "DoS Slowhttptest",
+            "attack_family": "DoS",
+            "attempted": false,
+            "evaluation_status": "INCLUDE_PRIMARY"
+        },
+        "DoS Hulk - Attempted": {
+            "original_label": "DoS Hulk - Attempted",
+            "attack_family": "DoS",
+            "attempted": true,
+            "evaluation_status": "EXCLUDE_PRIMARY"
+        },
+        "DoS GoldenEye": {
+            "original_label": "DoS GoldenEye",
+            "attack_family": "DoS",
+            "attempted": false,
+            "evaluation_status": "INCLUDE_PRIMARY"
+        },
+        "DoS GoldenEye - Attempted": {
+            "original_label": "DoS GoldenEye - Attempted",
+            "attack_family": "DoS",
+            "attempted": true,
+            "evaluation_status": "EXCLUDE_PRIMARY"
+        },
+        "Heartbleed": {
+            "original_label": "Heartbleed",
+            "attack_family": "Heartbleed",
+            "attempted": false,
+            "evaluation_status": "INCLUDE_PRIMARY"
+        }
+    },
+    "sensitivity_only_family_counts": {
+        "Infiltration-Portscan": 71767
+    }
+}
